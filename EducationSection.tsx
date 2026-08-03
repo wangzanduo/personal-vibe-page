@@ -3,6 +3,7 @@
  * 展示学历信息并突出在校期间的学生工作经历
  */
 
+import React from 'react';
 import { GraduationCap, Calendar, Award, Users, Star, Trophy, BookOpen, Mic, Flag } from 'lucide-react';
 interface StudentWork {
   id: number;

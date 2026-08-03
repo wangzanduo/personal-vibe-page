@@ -4,7 +4,7 @@
  * 左侧：公司Logo/时间/公司/职位，中间：工作内容，右侧：核心成果
  */
 
-import { useState } from 'react';
+import React, { useState } from 'react';
 import { Calendar, MapPin, Sparkles, Target, ArrowUpRight, Briefcase } from 'lucide-react';
 interface Experience {
   id: number;

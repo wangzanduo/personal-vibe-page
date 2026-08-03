@@ -3,6 +3,7 @@
  * 左右分栏布局：左侧介绍文字和CTA，右侧照片展示
  */
 
+import React from 'react';
 import { ArrowDown, FileText } from 'lucide-react';
 
 // 使用紫色底生活照片

@@ -4,7 +4,7 @@
  */
 
 import { Mail, MessageCircle, Download, Copy, Check } from 'lucide-react';
-import { useState } from 'react';
+import React, { useState } from 'react';
 export function ContactSection() {
   const [copied, setCopied] = useState(false);
   const email = 'wangzanduo0301@163.com';

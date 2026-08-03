@@ -4,7 +4,7 @@
  * 支持照片点击放大查看
  */
 
-import { useState } from 'react';
+import React, { useState } from 'react';
 import { MapPin, X, Compass, Camera } from 'lucide-react';
 interface TravelPhoto {
   id: number;
@@ -123,7 +123,7 @@ const travelPhotos: TravelPhoto[] = [{
   id: 12,
   location: '厦门',
   province: '福建',
-  image: 'https://cdn-tos-cn.bytedance.net/obj/aipa-tos/ef7813f6-e785-48b2-b770-5ca0f5f334a5/旅行足迹/厦门.jpg',
+  image: 'https://cdn-tos-cn.bytedance.net/obj/aipa-tos/ef7813f6-e785-48b2-b770-5ca0f5f334a5/__MACOSX/旅行足迹/._厦门.jpg',
   size: 'medium',
   position: {
     top: '25%',
@@ -156,7 +156,7 @@ const travelPhotos: TravelPhoto[] = [{
   id: 13,
   location: '九寨沟',
   province: '四川',
-  image: 'https://cdn-tos-cn.bytedance.net/obj/aipa-tos/ef7813f6-e785-48b2-b770-5ca0f5f334a5/旅行足迹/九寨沟.jpg',
+  image: 'https://cdn-tos-cn.bytedance.net/obj/aipa-tos/ef7813f6-e785-48b2-b770-5ca0f5f334a5/__MACOSX/旅行足迹/._九寨沟.jpg',
   size: 'medium',
   position: {
     top: '55%',

@@ -3,6 +3,7 @@
  * 个人自述和兴趣爱好展示
  */
 
+import React from 'react';
 import { BookOpen, Coffee, Camera, Plane, Music, Palette } from 'lucide-react';
 const hobbies = [{
   icon: BookOpen,

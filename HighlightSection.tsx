@@ -4,7 +4,7 @@
  * 支持点击查看详细感受
  */
 
-import { useState } from 'react';
+import React, { useState } from 'react';
 import { X, Trophy, Mic, Flag, Award, Users, Sparkles, Calendar, MapPin, Theater } from 'lucide-react';
 interface Highlight {
   id: number;
@@ -240,7 +240,7 @@ export function HighlightSection() {
                   <h3 className="text-xl font-bold text-[hsl(var(--foreground))] mb-1">
                     {selectedHighlight.title}
                   </h3>
-                  <p className="text-sm text-[hsl(var(--primary))] font-medium" style={{}}>通过团队协作获得三等奖{selectedHighlight.subtitle}通过团队协作获得三等奖</p>
+                  <p className="text-sm text-[hsl(var(--primary))] font-medium">{selectedHighlight.subtitle}</p>
                 </div>
               </div>
 
